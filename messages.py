@@ -41,5 +41,12 @@ def new_client(name: str, phone: str, interval: int) -> str:
     return f"🆕 Yangi mijoz ro'yxatdan o'tdi:\n👤 *{name}*\n📞 {phone}\n🕐 Har {interval} kun"
 
 
+def payment_reminder(due) -> str:
+    return (
+        f"💳 Eslatma: ertaga ({due:%d.%m.%Y}) server to'lovi kuni.\n"
+        "To'lov qilinmasa, bot to'xtab qoladi."
+    )
+
+
 def client_blocked(name: str, phone: str) -> str:
     return f"⚠️ {name} ({phone}) botni blokladi va ro'yxatdan o'chirildi."
